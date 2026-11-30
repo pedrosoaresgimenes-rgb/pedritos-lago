@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pedritos Lago! Lanches – Bebedouro</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff4d6;--card:#fff;--tx:#1b1b1b;--mut:#6b5b3e;--y:#ffc20e;--r:#d61f26;--k:#151515;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130c;--card:#261e10;--tx:#fff3d1;--mut:#d9c48f}}
+:root[data-theme="dark"]{--bg:#17130c;--card:#261e10;--tx:#fff3d1;--mut:#d9c48f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font:400 16px/1.5 Poppins,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--k);z-index:30}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.04em}
+a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--k);color:#fff}
+.tp{display:flex;justify-content:space-between;align-items:center;padding:8px 16px}
+.lg{font:400 26px Bangers,Impact,sans-serif;color:var(--y);letter-spacing:.05em;text-decoration:none}
+.ch{overflow-x:auto;white-space:nowrap;padding:0 12px 10px}
+.ch a{display:inline-block;padding:6px 13px;margin-right:6px;border-radius:99px;background:#2d2d2d;color:#fff;text-decoration:none;font-size:14px}
+.btn{display:inline-block;border:0;border-radius:99px;padding:12px 22px;font:700 15px Poppins,sans-serif;background:var(--y);color:#151515;text-decoration:none;cursor:pointer}
+.btn.r{background:var(--r);color:#fff}
+.hero{color:#fff;text-align:center;padding:52px 20px 60px;background:linear-gradient(115deg,transparent 72%,var(--r) 72% 84%,var(--y) 84% 91%,transparent 91%),var(--k)}
+.hero h1{font-size:clamp(52px,15vw,104px);line-height:.95;margin:0;color:var(--y);text-shadow:4px 4px 0 var(--r)}
+.rib{display:inline-block;background:var(--r);padding:2px 22px;transform:rotate(-2deg);font:400 22px Bangers,Impact,sans-serif;letter-spacing:.3em;margin:10px 0}
+.hero p{margin:6px auto 14px;max-width:440px;font-size:18px}
+.badge{display:inline-block;padding:4px 14px;border-radius:99px;font-weight:700;font-size:14px;margin-bottom:18px}
+.on{background:#1fa64a}.off{background:#6f6f6f}
+.hero .btn{margin:4px}
+section{max-width:980px;margin:0 auto;padding:36px 16px}
+h2{font-size:42px;margin:0 0 10px;color:var(--r)}
+h3{font-size:30px;margin:30px 0 10px}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.it{background:var(--card);border-radius:14px;padding:14px;border-left:6px solid var(--y);display:flex;flex-direction:column;gap:6px}
+.it p{margin:0;font-size:13px;color:var(--mut);flex:1}
+.add{margin:4px 6px 0 0;border:0;border-radius:99px;padding:8px 14px;background:var(--r);color:#fff;font:700 14px Poppins,sans-serif;cursor:pointer}
+.ph{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-size:60px;text-align:center}
+.ph small{display:block;font:600 13px Poppins,sans-serif;color:#151515}
+.rv{background:var(--card);border-radius:14px;padding:16px;border-top:6px solid var(--r)}
+.info{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+footer{background:var(--k);color:#fff;text-align:center;padding:28px 16px calc(90px + env(safe-area-inset-bottom,0px))}
+footer a{color:var(--y);margin:0 8px}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--k);color:#fff;display:none;justify-content:space-between;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));font-weight:700}
+#sh{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.65);display:none;align-items:flex-end;justify-content:center}
+#sh.o{display:flex}
+.pn{background:var(--card);width:100%;max-width:560px;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px))}
+.pn input,.pn select{width:100%;padding:10px;margin:4px 0 10px;border-radius:10px;border:1px solid #9a9a9a;font:inherit;background:var(--bg);color:var(--tx)}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed #8885}
+.q{width:30px;height:30px;border-radius:50%;border:0;background:var(--y);font:700 16px Poppins,sans-serif;cursor:pointer}
+#msg{color:var(--r);font-weight:600;min-height:22px}
+.wic{width:20px;height:20px;fill:currentColor;vertical-align:-4px;margin-right:6px}
+#wa{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:26;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:bottom .2s}
+#wa svg{width:34px;height:34px;fill:#fff}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wi" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+<header>
+<div class="tp"><a class="lg" href="#topo">PEDRITOS LAGO!</a><a class="btn" href="#cardapio">Pedir agora</a></div>
+<nav class="ch" id="chips"></nav>
+</header>
+
+<div class="hero" id="topo">
+<h1>PEDRITOS<br>LAGO!</h1>
+<div class="rib">LANCHES</div>
+<p>Feito na hora, do jeito que você gosta!</p>
+<div id="st" class="badge off"></div><br>
+<a class="btn" href="#cardapio">Ver cardápio</a>
+<a class="btn" style="background:#25d366;color:#fff" href="https://wa.me/5517991588645" target="_blank" rel="noopener"><svg class="wic"><use href="#wi"/></svg>Chamar no WhatsApp</a>
+</div>
+
+<section id="cardapio">
+<h2>Cardápio</h2>
+<p>Toque em um item para adicionar ao pedido. No final, o pedido segue pronto para o nosso WhatsApp.</p>
+<div id="menu"></div>
+</section>
+
+<section id="sobre">
+<h2>Sobre nós</h2>
+<p>O Pedritos Lago! é um trailer de lanches de Bebedouro com um jeito simples de trabalhar: tudo feito na hora, do jeito que você gosta. Tem hambúrguer, hot dog, bauru, mandioca, batata e porções para dividir com a turma. Sabor que conquista!</p>
+<!-- TROQUE este texto pela história real do trailer quando tiver -->
+</section>
+
+<section id="galeria">
+<h2>Galeria</h2>
+<div class="g" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">
+<div class="ph" style="background:var(--y)"><span>🍔<small>Artesanais</small></span></div>
+<div class="ph" style="background:var(--r)"><span>🌭<small style="color:#fff">Hot dog</small></span></div>
+<div class="ph" style="background:#ff8a1f"><span>🍟<small>Batatas</small></span></div>
+<div class="ph" style="background:var(--y)"><span>🍗<small>Porções</small></span></div>
+<div class="ph" style="background:var(--r)"><span>🥟<small style="color:#fff">Salgadinhos</small></span></div>
+<div class="ph" style="background:#ff8a1f"><span>🥤<small>Bebidas</small></span></div>
+</div>
+<p>Fotos reais dos lanches em breve.</p>
+<!-- TROQUE os blocos acima por <img> com fotos reais -->
+</section>
+
+<section id="avaliacoes">
+<h2>Quem provou, aprovou</h2>
+<!-- AVALIAÇÕES DE EXEMPLO: troque por comentários reais de clientes -->
+<div class="g">
+<div class="rv">⭐⭐⭐⭐⭐<p>Lanche bem recheado e chega quentinho. Já virou parada fixa da semana!</p><b>Cliente</b></div>
+<div class="rv">⭐⭐⭐⭐⭐<p>A batata com bacon e cheddar é de outro mundo. Muito bem servida.</p><b>Cliente</b></div>
+<div class="rv">⭐⭐⭐⭐⭐<p>Atendimento rápido e o pedido pelo WhatsApp é super fácil.</p><b>Cliente</b></div>
+</div>
+</section>
+
+<section id="onde">
+<h2>Onde estamos</h2>
+<div class="info">
+<div class="rv"><h3 style="margin:0">📍 Endereço</h3><p>Av. Sérgio Sessa Stamato, 197<br>Perto do museu, Bebedouro/SP</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A9rgio+Sessa+Stamato+197+Bebedouro+SP">Abrir no mapa</a></div>
+<div class="rv"><h3 style="margin:0">⏰ Horários</h3><p>Quarta a domingo, das 18h30 às 00h.<br>Fechado às segundas e terças.</p></div>
+<div class="rv"><h3 style="margin:0">🛵 Como receber</h3><p>Retire no trailer, consuma nas mesinhas ou peça entrega. Taxa e região de entrega: combine pelo WhatsApp.</p></div>
+</div>
+</section>
+
+<footer>
+<div class="lg" style="font-size:32px">PEDRITOS LAGO!</div>
+<p>Sabor que conquista!</p>
+<a href="https://www.instagram.com/pedritos_lago/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://wa.me/5517991588645" target="_blank" rel="noopener">WhatsApp (17) 99158-8645</a>
+</footer>
+
+<a id="wa" href="https://wa.me/5517991588645" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg><use href="#wi"/></svg></a>
+<div id="bar"><span id="cnt"></span><button class="btn" onclick="sh.classList.add('o')">Ver pedido</button></div>
+<div id="sh" onclick="if(event.target==this)this.classList.remove('o')">
+<div class="pn">
+<h2 style="margin:0">Seu pedido</h2>
+<div id="lines"></div>
+<label>Seu nome<input id="nm" autocomplete="name"></label>
+<label>Como vai receber?<select id="tp"><option>Retirada no trailer</option><option>Entrega</option><option>Consumo no local</option></select></label>
+<label id="adw" style="display:none">Endereço de entrega<input id="ad" autocomplete="street-address"></label>
+<label>Forma de pagamento<input id="pg" placeholder="Ex.: Pix, cartão ou dinheiro"></label>
+<label>Observações<input id="ob" placeholder="Ex.: sem cebola"></label>
+<div id="msg"></div>
+<button class="btn r" style="width:100%" onclick="send()"><svg class="wic"><use href="#wi"/></svg>Enviar pedido pelo WhatsApp</button>
+<button class="btn" id="cp" style="display:none;width:100%;margin-top:8px" onclick="navigator.clipboard.writeText(window.last).then(()=>msg.textContent='Pedido copiado! Cole no WhatsApp do (17) 99158-8645.',()=>msg.textContent='Não foi possível copiar automaticamente.')">Copiar pedido</button>
+<button class="btn" style="width:100%;margin-top:8px" onclick="sh.classList.remove('o')">Continuar escolhendo</button>
+</div>
+</div>
+
+<script>
+const D=`#Lanches|🍔
+X Linguiça|Linguiça, queijo e vinagrete|25
+X Burguer|Hambúrguer 120g, presunto, queijo, milho e batata palha|20
+X Salada|Hambúrguer 120g, presunto, queijo e salada|25
+X Egg|Hambúrguer 120g, presunto, queijo, salada e ovo|26
+X Bacon|Hambúrguer 120g, presunto, queijo, bacon e salada|30
+X Egg Bacon|Hambúrguer 120g, presunto, queijo, salada, ovo e bacon|31
+X Tudo|Hambúrguer 120g, ovo, bacon, queijo, presunto, catupiry, salada, batata palha e salsicha|40
+X Calabresa|Calabresa, cebola, tomate e queijo|25
+X Calabresa Tudo|Calabresa, cebola, tomate, queijo, bacon, catupiry, ovo e batata palha|40
+X Catupiry|Filé de frango, queijo, milho, alface, tomate e catupiry|34
+X Frango|Filé de frango, presunto, queijo e salada|28
+X Frango Bacon|Filé de frango, presunto, queijo, salada e bacon|34
+X Frango Tudo|Filé de frango, presunto, queijo, salada, catupiry, ovo e batata palha|40
+X Frango Especial|Filé de frango, alface, tomate, bacon, muçarela e catupiry|40
+Misto|Presunto, queijo e tomate|19
+Misto com Ovo|Presunto, queijo, tomate e ovo|22
+Americano|Presunto, queijo, ovo, bacon, salada, milho e batata palha|26
+Vegetariano|Queijo, catupiry, milho, salada e batata palha|20
+Especial da Casa|Linguiça artesanal, carne bovina, alface, tomate, cebola, bacon, muçarela e catupiry|45
+#Artesanais|⭐
+X Bacon Artesanal|Alface, tomate, bacon, hambúrguer 120g, presunto e muçarela|28
+X Bacon Especial|Alface, tomate, hambúrguer 120g, presunto, muçarela, bacon e catupiry|34
+X Bacon Cheddar|Alface, tomate, bacon, hambúrguer 120g, cheddar e muçarela|34
+X Bacon Turbo|Alface, tomate, hambúrguer 120g duplo, presunto, muçarela, catupiry e ovo|38
+#Mini lanches|🍔
+Burguezinho|Hambúrguer 56g, presunto, queijo e batata palha|13
+Saladinha|Hambúrguer 56g, presunto, queijo e salada|16
+Egginho|Hambúrguer 56g, presunto, queijo, salada e ovo|21
+Baconzinho|Hambúrguer 56g, presunto, queijo, bacon e salada|22
+Egginho Bacon|Hambúrguer 56g, presunto, queijo, salada, ovo e bacon|23
+X Tudinho|Hambúrguer 56g, ovo, bacon, queijo, presunto, catupiry, salada, batata palha e salsicha|30
+#Hot dog|🌭
+Dog Simples|Salsicha, ketchup, mostarda, maionese, milho e batata palha|15
+Dog Salada|Base do dog simples, purê e salada|18
+Dog Frango|Base do dog simples, purê, queijo e frango desfiado|23
+Dog Bacon|Base do dog simples, purê e bacon|25
+Dog Tudo|Base do dog simples, purê, queijo e bacon|33
+Dog Especial|Base do dog simples, purê, filé de frango, queijo, bacon e salada|45
+#Bauru|🥪
+Bauru|Carne bovina, queijo e tomate|35
+Bauru Acebolado|Carne bovina, queijo, tomate e cebola|38
+Bauru com Bacon|Carne bovina, queijo, tomate e bacon|39
+Bauru Tudo|Carne bovina, queijo, tomate, salsicha, catupiry, presunto, ovo, bacon e batata palha|45
+#Mandioca|🥔
+Mandioca de Carne|Purê de mandioca, carne bovina, tomate, cebola, catupiry, mostarda, ketchup, batata palha, presunto e queijo|37
+Mandioca de Frango|Purê de mandioca, filé de frango, tomate, cebola, catupiry, molhos, batata palha, presunto e queijo|37
+Mandioca de Calabresa|Purê de mandioca, calabresa, tomate, cebola, catupiry, molhos, batata palha, presunto e queijo|37
+Mandioca de Brócolis|Purê de mandioca, brócolis, tomate, cebola, catupiry, molhos, batata palha, presunto e queijo|37
+Mandioca de Brócolis e Bacon|Purê de mandioca, brócolis, bacon, tomate, cebola, catupiry, molhos, batata palha, presunto e queijo|37
+Mandioca Vegetariana|Purê de mandioca, azeitona, palmito, brócolis, molhos, milho, cebola, tomate, catupiry e queijo|37
+Mandioca Frita||17
+Mandioca na Chapa 400g||30
+#Batata|🍟|300g,600g
+Batata Tradicional||28/35
+Batata Catupiry||30/40
+Batata Cheddar||38/48
+Batata Bacon Catupiry||40/50
+Batata Bacon Cheddar||45/55
+Batata Calabresa Catupiry||43/48
+Batata Bacon Mussarela||43/48
+Batata Bacon Catupiry Cheddar||50/58
+Batata Bacon Catupiry Presunto Calabresa||50/60
+Batata Bacon Cheddar Presunto Calabresa||55/65
+#Porções|🍗|300g,600g
+Carne 1|Carne bovina em tiras, cebola, tomate, pão e mandioca frita|70/100
+Frango com Catupiry|Filé de frango em tiras, tomate, cebola, catupiry e pão|55/75
+Frango Parmegiana|Filé de frango em tiras, presunto, catupiry, queijo, tomate e pão|55/75
+Frango na Chapa|Filé de frango em tiras, cebola, tomate e pão|-/65
+Calabresa|Calabresa, cebola, tomate e pão|-/52
+Calafrango|Filé de frango, calabresa, tomate, catupiry e pão|55/75
+Mista|Carne bovina 150g, filé de frango 150g, mandioca, pão, batata e calabresa|55/75
+#Salgadinhos|🥟
+Coxinha|12 unidades|20
+Quibe|12 unidades|20
+Bolinha de Queijo|12 unidades|20
+Mix de Salgados|18 unidades|32
+#Bebidas|🥤
+Refrigerante lata||7
+Refrigerante 600 ml||10
+Refrigerante 1 litro||10
+Refrigerante 2 litros||18
+Suco 450 ml||9
+Suco 900 ml||17
+H2O Limoneto||9
+Água sem gás||4
+Água com gás||5
+Cerveja lata||6
+Cerveja latão||10`;
+const R=v=>"R$ "+v.toFixed(2).replace(".",","),W="5517991588645",C={},cats=[];
+D.split("\n").forEach(l=>{if(l[0]=="#"){const[n,e,s]=l.slice(1).split("|");cats.push({n,e,s:s?s.split(","):null,it:[]})}else{const[n,d,p]=l.split("|");cats[cats.length-1].it.push({n,d,p:p.split("/").map(x=>x=="-"?null:+x)})}});
+chips.innerHTML=cats.map((c,i)=>`<a href="#c${i}">${c.e} ${c.n}</a>`).join("");
+menu.innerHTML=cats.map((c,i)=>`<h3 id="c${i}">${c.e} ${c.n}</h3><div class="g">`+c.it.map((x,j)=>`<div class="it"><b>${x.n}</b>${x.d?`<p>${x.d}</p>`:"<p></p>"}<div>`+x.p.map((v,k)=>v==null?"":`<button class="add" onclick="add('${i}-${j}-${k}')">${c.s?c.s[k]+" · ":""}${R(v)} +</button>`).join("")+`</div></div>`).join("")+`</div>`).join("");
+function add(k){const[a,b,c]=k.split("-").map(Number),t=cats[a],i=t.it[b];C[k]=C[k]||{n:i.n+(t.s?" "+t.s[c]:""),p:i.p[c],q:0};C[k].q++;upd()}
+function ch(k,d){C[k].q+=d;if(C[k].q<1)delete C[k];upd()}
+function upd(){const ks=Object.keys(C),n=ks.reduce((s,k)=>s+C[k].q,0),t=ks.reduce((s,k)=>s+C[k].q*C[k].p,0);bar.style.display=n?"flex":"none";wa.style.bottom=n?"calc(76px + env(safe-area-inset-bottom,0px))":"calc(18px + env(safe-area-inset-bottom,0px))";cnt.textContent="🛒 "+n+(n>1?" itens":" item")+" · "+R(t);lines.innerHTML=n?ks.map(k=>`<div class="ln"><span>${C[k].n}<br><small>${R(C[k].p)}</small></span><span><button class="q" onclick="ch('${k}',-1)">−</button> ${C[k].q} <button class="q" onclick="ch('${k}',1)">+</button></span></div>`).join("")+`<p><b>Total: ${R(t)}</b></p>`:"<p>Seu pedido está vazio.</p>";if(!n)sh.classList.remove("o")}
+tp.onchange=()=>adw.style.display=tp.value=="Entrega"?"block":"none";
+function send(){const e=tp.value=="Entrega";if(!nm.value.trim()||(e&&!ad.value.trim())){msg.textContent="Preencha seu nome"+(e?" e o endereço de entrega":"")+".";return}msg.textContent="";let t=0,s="*Novo pedido – Pedritos Lago!*\n\n";for(const k in C){const x=C[k];t+=x.q*x.p;s+=x.q+"x "+x.n+" – "+R(x.q*x.p)+"\n"}s+="\n*Total dos itens: "+R(t)+"*"+(e?" (taxa de entrega à parte)":"")+"\n\nNome: "+nm.value+"\nTipo: "+tp.value+(e?"\nEndereço: "+ad.value:"")+(pg.value?"\nPagamento: "+pg.value:"")+(ob.value?"\nObs.: "+ob.value:"");window.last=s;cp.style.display="block";msg.textContent="Se o WhatsApp não abrir, toque em Copiar pedido e envie para (17) 99158-8645.";window.open("https://wa.me/"+W+"?text="+encodeURIComponent(s),"_blank")}
+(()=>{const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Sao_Paulo",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()),g=t=>p.find(x=>x.type==t).value,d=g("weekday"),m=(+g("hour")%24)*60+ +g("minute"),o=d!="Mon"&&d!="Tue"&&m>=1110;st.className="badge "+(o?"on":"off");st.textContent=o?"🟢 Aberto agora até 00h":"🔴 Fechado agora · abrimos de quarta a domingo, às 18h30"})();
+upd();
+</script>
+</body>
+</html>
